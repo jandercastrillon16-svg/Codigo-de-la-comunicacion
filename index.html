@@ -7,7 +7,7 @@
   <meta name="description" content="Un recorrido por los tipos de comunicación, sus conceptos y lo que aprendimos en equipo.">
   <title>Comunicar para construir</title>
 
-  <link rel="stylesheet" href="estilos.css">
+  <link rel="stylesheet" href="estilos.css?v=2">
 </head>
 
 <body>
@@ -790,7 +790,10 @@
   <dialog class="document-viewer" id="document-viewer" aria-labelledby="document-viewer-title">
     <div class="document-viewer-header">
       <h2 id="document-viewer-title">Evidencia</h2>
-      <button class="document-viewer-close" id="document-viewer-close" type="button" aria-label="Cerrar visor">×</button>
+      <button class="document-viewer-close" id="document-viewer-close" type="button" aria-label="Cerrar visor">
+        <span aria-hidden="true">×</span>
+        <span>Cerrar</span>
+      </button>
     </div>
     <iframe id="document-viewer-frame" title="Documento de evidencia" src="about:blank"></iframe>
   </dialog>
