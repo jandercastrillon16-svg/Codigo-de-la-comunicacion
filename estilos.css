@@ -104,17 +104,6 @@ section {
   margin: 0 auto 38px;
 }
 
-.intro {
-  background: var(--blanco);
-}
-
-.intro-content {
-  max-width: 900px;
-  margin: auto;
-  font-size: 17px;
-  text-align: justify;
-}
-
 .topics {
   background: var(--salvia);
 }
@@ -137,17 +126,6 @@ section {
   margin-bottom: 10px;
 }
 
-.adso {
-  background: var(--blanco);
-}
-
-.adso-content {
-  max-width: 900px;
-  margin: auto;
-  text-align: justify;
-  font-size: 17px;
-}
-
 .challenge {
   background: var(--verde);
   color: var(--blanco);
@@ -161,9 +139,13 @@ section {
   color: #DCE7DE;
 }
 
+.challenge-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+}
+
 .challenge-content {
-  max-width: 900px;
-  margin: auto;
   background: var(--verde-claro);
   padding: 30px;
   border-radius: 12px;
@@ -194,6 +176,23 @@ section {
   margin-bottom: 18px;
   padding-bottom: 10px;
   border-bottom: 2px solid var(--terracota);
+}
+
+.evidence-downloads {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 18px;
+  list-style: none;
+  margin-bottom: 20px;
+}
+
+.evidence-downloads a {
+  color: var(--verde-claro);
+  text-underline-offset: 3px;
+}
+
+.evidence-downloads a:hover {
+  color: var(--terracota);
 }
 
 details {
